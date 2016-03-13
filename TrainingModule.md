@@ -19,3 +19,5 @@ Für das Training wird die Pipeline lediglich mit dem BreakIteratorSegmenter, de
         );
     }
  `
+
+Das Trainingsmodul hat zwei Outputs: [PriorProbabilities.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/PriorProbabilities.txt) und [AdjectivesVerbsList.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/AdjectivesVerbsList.txt).
