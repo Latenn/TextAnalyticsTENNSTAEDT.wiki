@@ -15,3 +15,8 @@ Der Classifier bekommt als Argument eine der nach dem [[Trainingsdurchlauf|Train
 [UniqueProbabilityListTestSmooth](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityListTestSmooth.txt) = Liste für die alternative Klassifizierung mit Smoothing
 
 Die [Outputs](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.unidue.langtech.teaching.pp.example/output) wurden für die jeweiligen Listen auf den Testdaten berechnet. Bei Ausführung der Pipeline wird eine Output-Datei in der [obersten Ebene](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.unidue.langtech.teaching.pp.example) des Projektordners erstellt. Standardmäßig ist diese als "OutputSmooth.txt" benannt, da die Pipeline im Normalstatus mit der [UniqueProbabilityListSmooth](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityListSmooth.txt) gelaunched wird. Die Benennung für die übrigen Output-Varianten erfolgt analog, muss jedoch manuell vorgenommen werden (siehe [[Printer|Printer]]).
+
+### Trainingsdurchlauf
+
+Im Trainingsdurchlauf bekommt der Reader als Trainingsdatensatz [TrainingdataFinal.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/TrainingdataFinal.txt) übergeben.
+
