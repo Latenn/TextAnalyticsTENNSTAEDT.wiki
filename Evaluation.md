@@ -1,9 +1,6 @@
 ## Evaluation
 
-Die verschiedenen Ansätze liefern folgende Ergebniswerte:  
-
-
-    
+Die verschiedenen Ansätze liefern folgende Ergebniswerte:    
 	  
 
       posValue *= posProb.get(x);			 
