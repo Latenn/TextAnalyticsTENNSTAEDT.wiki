@@ -26,3 +26,6 @@ Bei Anwendung des Smoothings steigt die Accuracy um 7.6% an, das durchschnittlic
       Positive F-Measure = 0.4015474                Positive F-Measure = 0.5291044
       Negative F-Measure = 0.11969531               Negative F-Measure = 0.025773197
       Neutral F-Measure = 0.60770714                Neutral F-Measure = 0.6559756
+
+
+Es zeigen sich ähnliche Ergebnisse. Auch hier steigen Accuracy und durchschnittliches F-Measure durch Anwenden des Smoothing.
