@@ -15,6 +15,7 @@ Im Anschluss erfolgt die Verrechnung der Gesamtwahrscheinlichkeitswerte für den
 Der entstehende Wert ist die Grundlage für die Entscheidungslogik, die für den Tweet die Klasse festlegt, deren Wahrscheinlichkeit am höchsten ist:
 
 `
+
 if (posValue > negValue && posValue > neuValue){
     	   detectedValue.setValue("positive");
 
