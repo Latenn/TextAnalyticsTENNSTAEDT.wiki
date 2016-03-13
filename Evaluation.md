@@ -13,7 +13,7 @@
 
 
 
-Bei Anwendung des Smoothings steigt die Accuracy um 7.6% an, das durchschnittliche F-Measure verändert sich nur geringfügig. Es fällt auf, dass in beiden Fällen die Werte für negative Tweets besonders schlecht sind. Die Precision liegt zwar bei 71.4% (Smooth), der Recal jedoch lediglich bei 1.3%. Es ist anzumerken, dass in den Trainingsdaten lediglich 14% aller Tweets negativ waren. Gegebenenfalls würde der Klassifikator mit einem größeren Trainingsset besser abschneiden.
+Bei Anwendung des Smoothings steigt die Accuracy um 7.6% an, das durchschnittliche F-Measure verändert sich nur geringfügig. Es fällt auf, dass in beiden Fällen die Werte für negative Tweets besonders schlecht sind. Die Precision liegt zwar bei 71.4% (Smooth), der Recal jedoch lediglich bei 1.3%. Es ist anzumerken, dass in den Trainingsdaten lediglich 14.8% aller Tweets negativ waren. Gegebenenfalls würde der Klassifikator mit einem größeren Trainingsset besser abschneiden.
 
 Ausführliche Outputs:  
 [Ohne Smoothing](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/output/Output.txt)  
