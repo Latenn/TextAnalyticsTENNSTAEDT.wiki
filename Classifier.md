@@ -16,9 +16,15 @@ Der entstehende Wert ist die Grundlage für die Entscheidungslogik, die für den
 
 `
 if (posValue > negValue && posValue > neuValue){
+
     	   detectedValue.setValue("positive");
+
        }else if (negValue > posValue && negValue > neuValue){
+
     	   detectedValue.setValue("negative");
+
        }else if (neuValue > posValue && neuValue > negValue){
+
     	   detectedValue.setValue("neutral");
+
        }else { detectedValue.setValue("neutral");}`
