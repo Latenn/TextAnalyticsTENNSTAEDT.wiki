@@ -21,3 +21,5 @@ Für das Training wird die Pipeline lediglich mit dem BreakIteratorSegmenter, de
  `
 
 Das Trainingsmodul hat zwei Outputs: [PriorProbabilities.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/PriorProbabilities.txt) und [AdjectivesVerbsList.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/AdjectivesVerbsList.txt).
+PriorProbabilities.txt enthält lediglich 3 Priori-Wahrscheinlichkeitswerte für das generelle Auftreten der drei Klassen. Sie wird später vom Classifier verwendet.
+AdjectivesVerbsList.txt enthält alle Adjektive und Verben die in den Trainingsdaten vorkamen, zuzüglich ihrer Gold-Klassen.
