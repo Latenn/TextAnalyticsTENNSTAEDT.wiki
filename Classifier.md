@@ -6,4 +6,4 @@ Die Wahrscheinlichkeitsliste wird zunächst eingelesen. Anschließend werden fü
 
 `posValue *= posProb.get(x);			 
  negValue *= negProb.get(x);   
- neuValue *= neuProb.get(x);	  `
+ neuValue *= neuProb.get(x); `
