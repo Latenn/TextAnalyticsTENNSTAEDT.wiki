@@ -6,3 +6,4 @@ Das vorliegende Projekt behandelt die SemEval-Task "Sentiment Analysis in Twitte
 
 ## Inhalt
 
+[GitHub](https://github.com/)
