@@ -10,3 +10,5 @@ Der Classifier bekommt als Argument eine der nach dem [[Trainingsdurchlauf|Train
 [UniqueProbabilityListTest](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityListTest.txt) = Liste für die alternative Klassifizierung ohne Smoothing
 
 [UniqueProbabilityListTestSmooth](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityListTestSmooth.txt) = Liste für die alternative Klassifizierung mit Smoothing
+
+Die [Outputs](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.unidue.langtech.teaching.pp.example/output) wurden für die jeweiligen Listen auf den Testdaten berechnet. Bei Ausführung der Pipeline wird eine Output-Datei in der [obersten Ebene](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.unidue.langtech.teaching.pp.example) des Projektordners erstellt. 
