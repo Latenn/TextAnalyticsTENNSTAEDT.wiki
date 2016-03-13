@@ -19,3 +19,5 @@ Das vorliegende Projekt behandelt die SemEval-Task "Sentiment Analysis in Twitte
 [[TrainingModule|TrainingModule]]
 
 [[Classifier|Classifier]]
+
+[[Printer|Printer]]
