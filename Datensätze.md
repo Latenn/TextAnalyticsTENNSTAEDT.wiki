@@ -4,8 +4,8 @@ Als Grundlage für die Berechnung der Wahrscheinlichkeiten zur späteren Klassif
 
 ### Die Benennung der Datensätze
 
-Gesamtdatensatz: Training_Test_Data.txt
+Gesamtdatensatz: [/src/test/resources/test/Training_Test_Data.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/Training_Test_Data.txt)
 
-Trainingsdatensatz: TrainingDataFinal.txt
+Trainingsdatensatz: [/src/test/resources/test/TrainingdataFinal.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/TrainingdataFinal.txt)
 
-Testdatensatz: Testdata.txt
+Testdatensatz: [/src/test/resources/test/Testdata.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/Testdata.txt)
