@@ -33,3 +33,7 @@ Ausführliche Outputs:
 
 
 Es zeigen sich ähnliche Ergebnisse. Auch hier steigen Accuracy und durchschnittliches F-Measure durch Anwenden des Smoothing.
+
+Ausführliche Outputs:  
+[Ohne Smoothing](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/output/OutputTest.txt)  
+[Mit Smoothing](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/output/OutputTestSmooth.txt)
