@@ -11,8 +11,6 @@ Die Wahrscheinlichkeitsliste wird zunächst eingelesen. Anschließend werden fü
     			   posValue *= posProb.get(x);			 
     			   negValue *= negProb.get(x);   
     			   neuValue *= neuProb.get(x);	   
-    			   matchCount += 1;
-    			   System.out.println(words.get(i) + " " + posProb.get(x) + " " + negProb.get(x) + " " + neuProb.get(x));
     		   }
     	   }
        }`
