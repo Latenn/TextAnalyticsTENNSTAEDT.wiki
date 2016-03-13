@@ -3,6 +3,6 @@
 Die verschiedenen Ansätze liefern folgende Ergebniswerte:    
 	  
 
-      posValue *= posProb.get(x);			 
-      negValue *= negProb.get(x);   
-      neuValue *= neuProb.get(x);
+      Accuracy = 0.4962043			 
+      Average F-Measure = 0.4182115   
+      -----------------
