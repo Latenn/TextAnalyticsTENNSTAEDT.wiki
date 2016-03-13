@@ -9,3 +9,5 @@ Das vorliegende Projekt behandelt die SemEval-Task "Sentiment Analysis in Twitte
 ## Allgemeines
 
 [[Datensätze|Datensätze]]
+
+[[Lösungsansatz|Lösungsansatz]]
