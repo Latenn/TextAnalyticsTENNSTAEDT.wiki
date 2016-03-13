@@ -1,0 +1,3 @@
+### ProbabilityCalculatorTest / ProbabilityCalculatorTestSmooth
+
+Die Utility-Klassen [ProbabilityCalculatorTest](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/utility/ProbabilityCalculatorTest.java) und [ProbabilityCalculatorTestSmooth](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/utility/ProbabilityCalculatorTestSmooth.java) funktionieren prinzipiell genau so wie die [[klassischen Varianten|ProbabilityCalculator]]. 
