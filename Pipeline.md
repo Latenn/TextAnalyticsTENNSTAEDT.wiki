@@ -9,4 +9,4 @@ Der Classifier bekommt als Argument eine der nach dem [[Trainingsdurchlauf|Train
 
 [UniqueProbabilityListTest](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityListTest.txt) = Liste für die alternative Klassifizierung ohne Smoothing
 
-[UniqueProbabilityListTestSmooth](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityListTestSooth.txt) = Liste für die alternative Klassifizierung mit Smoothing
+[UniqueProbabilityListTestSmooth](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityListTestSmooth.txt) = Liste für die alternative Klassifizierung mit Smoothing
