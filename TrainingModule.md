@@ -1,6 +1,6 @@
 ### Das Trainingsmodul
 
-Das [Trainingsmodul](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/main/java/de/unidue/langtech/teaching/pp/example/TrainingModule.java) ist sowohl für die Berechnung der Vorkommensliste aller Adjektive und Verben (für die [Utility-Klassen](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.unidue.langtech.teaching.pp.example/utility), als auch für die Berechnung der Priori-Wahrscheinlichkeiten (für den [[Classifier|Classifier]]) zuständig.
+Das [Trainingsmodul](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/main/java/de/unidue/langtech/teaching/pp/example/TrainingModule.java) ist sowohl für die Berechnung der Vorkommensliste aller Adjektive und Verben (für die [Utility-Klassen](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.unidue.langtech.teaching.pp.example/utility)), als auch für die Berechnung der Priori-Wahrscheinlichkeiten (für den [[Classifier|Classifier]]) zuständig.
 Für das Training wird die Pipeline lediglich mit dem BreakIteratorSegmenter, dem StanfordPosTagger und dem TrainingModule gelaunched. Dem Reader werden dabei die [Trainingsdaten](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/TrainingdataFinal.txt) übergeben:
 `
 
