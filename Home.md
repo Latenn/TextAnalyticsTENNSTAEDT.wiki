@@ -25,3 +25,5 @@ Das vorliegende Projekt behandelt die SemEval-Task "Sentiment Analysis in Twitte
 ### Utility-Klassen
 
 [[ProbabilityCalculator / ProbabilityCalculatorSmooth|ProbabilityCalculator]]
+
+[[ProbabilityCalculatorTest / ProbabilityCalculatorTestSmooth|ProbabilityCalculator]]
