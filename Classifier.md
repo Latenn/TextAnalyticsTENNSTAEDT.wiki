@@ -13,8 +13,8 @@ Die Wahrscheinlichkeitsliste wird zunächst eingelesen. Anschließend werden fü
 Im Anschluss erfolgt die Verrechnung der Gesamtwahrscheinlichkeitswerte für den Tweet mit den zu Beginn eingelesenen [Priori-Wahrscheinlichkeiten](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/PriorProbabilities.txt).
 Der entstehende Wert ist die Grundlage für die Entscheidungslogik, die für den Tweet die Klasse festlegt, deren Wahrscheinlichkeit am höchsten ist:
 
-`
-       if (posValue > negValue && posValue > neuValue){
+
+      
 
        if (posValue > negValue && posValue > neuValue){
 
@@ -28,6 +28,6 @@ Der entstehende Wert ist die Grundlage für die Entscheidungslogik, die für den
 
     	   detectedValue.setValue("neutral");
 
-       }else { detectedValue.setValue("neutral");}`
+       }else { detectedValue.setValue("neutral");}
 
 Kann durch die Werte keine Entscheidung erfolgen, wird die Majority-Class "neutral" ausgewählt.
