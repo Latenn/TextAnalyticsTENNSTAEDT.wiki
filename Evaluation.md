@@ -1,6 +1,6 @@
 ## Evaluation
 
-Die verschiedenen Ansätze liefern folgende Ergebniswerte:    
+### Klassisches Verfahren ohne Smoothing    
 	  
 
       Accuracy = 0.4962043			 
