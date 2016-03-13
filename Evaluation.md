@@ -5,7 +5,7 @@
       **Ohne Smoothing**                            **Mit Smoothing**
 
       Accuracy = 0.4962043                          Accuracy = 0.57280888	 
-      (f1_pos+f1_neg)/2 = 0.33004245                Average F-Measure = 0.42678288
+      (f1_pos+f1_neg)/2 = 0.33004245                (f1_pos+f1_neg)/2 = 0.31109318
       -------------------------------               -------------------------------
       Positive F-Measure = 0.43528563               Positive F-Measure = 0.56677073
       Negative F-Measure = 0.22479929               Negative F-Measure = 0.05541561
