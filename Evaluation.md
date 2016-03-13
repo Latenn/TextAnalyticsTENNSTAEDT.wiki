@@ -27,14 +27,16 @@ Ausführliche Outputs:
       **Ohne Smoothing**                            **Mit Smoothing**
 
       Accuracy = 0.49482403                         Accuracy = 0.5606165	 
-      Average F-Measure = 0.37631664                Average F-Measure = 0.40361774
+      (f1_pos+f1_neg)/2 = 0.26062137                (f1_pos+f1_neg)/2 = 0.27743882
       -------------------------------               -------------------------------
       Positive F-Measure = 0.4015474                Positive F-Measure = 0.5291044
       Negative F-Measure = 0.11969531               Negative F-Measure = 0.025773197
       Neutral F-Measure = 0.60770714                Neutral F-Measure = 0.6559756
 
+      Average F-Measure = 0.37631664                Average F-Measure = 0.40361774
 
-Es zeigen sich ähnliche Ergebnisse. Auch hier steigen Accuracy und durchschnittliches F-Measure durch Anwenden des Smoothing.
+
+Es zeigen sich ähnliche Ergebnisse. Auch hier steigen Accuracy und durchschnittliches F-Measure durch Anwenden des Smoothing. Wieder fällt das negative F-Measure stark.
 
 Ausführliche Outputs:  
 [Ohne Smoothing](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/output/OutputTest.txt)  
