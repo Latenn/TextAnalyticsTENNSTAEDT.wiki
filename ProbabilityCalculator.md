@@ -6,6 +6,8 @@ Es handelt sich hierbei um die klassische Naive-Bayes-Variante. Dabei wird hier 
 
 `Wortart, Wort, Klasse, Häufigkeit des Vorkommens des Worts, Häufigkeit für Wort = positiv, Häufigkeit für Wort = negativ, Häufigkeit für Wort = neutral, Wahrscheinlichkeit für Wort = positiv, Wahrscheinlichkeit für Wort = negativ, Wahrscheinlichkeit für Wort = neutral, Gesamthäufigkeit positiver Wörter, Gesamthäufigkeit negativer Wörter, Gesamthäufigkeit neutraler Wörter`
 
+Die letzten drei Einträge fallen bei der [[Alternativ-Version|ProbabilityCalculatorTest]] weg, da diese dort für die Berechnung nicht relevant sind.
+
 Im zweiten Schritt wird die Liste dann überarbeitet, sodass jedes Wort nur ein einziges Mal vorkommt. Ergebnis ist die [UniqueProbabilityList](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityList.txt) bzw. [UniqueProbabilityListSmooth](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityListSmooth.txt). Die Formatierung ist dabei wie folgt tab-seperated:
 
 `Wort, Wahrscheinlichkeit für Wort = positiv, Wahrscheinlichkeit für Wort = negativ, Wahrscheinlichkeit für Wort = positiv`
