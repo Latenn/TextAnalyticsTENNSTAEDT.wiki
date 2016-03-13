@@ -17,7 +17,7 @@ Die Pipeline beinhaltet im Testdurchlauf 4 Module: BreakIteratorSegmenter, Stanf
                 AnalysisEngineFactory.createEngineDescription(BreakIteratorSegmenter.class),
                 AnalysisEngineFactory.createEngineDescription(StanfordPosTagger.class, StanfordPosTagger.PARAM_LANGUAGE, "en"),
                 AnalysisEngineFactory.createEngineDescription(Classifier.class, Classifier.PARAM_INPUT_FILE, "src/test/resources/test/UniqueProbabilityListSmooth.txt"),
-AnalysisEngineFactory.createEngineDescription(Printer.class)
+                AnalysisEngineFactory.createEngineDescription(Printer.class)
         );
     }
  `
