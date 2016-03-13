@@ -11,7 +11,7 @@ Für das Training wird die Pipeline lediglich mit dem BreakIteratorSegmenter, de
         SimplePipeline.runPipeline(
                 CollectionReaderFactory.createReader(
                         MyReader.class,
-                        MyReader.PARAM_INPUT_FILE, "src/test/resources/test/Testdata.txt"
+                        MyReader.PARAM_INPUT_FILE, "src/test/resources/test/TrainingdataFinal.txt"
                 ),
                 AnalysisEngineFactory.createEngineDescription(BreakIteratorSegmenter.class),
                 AnalysisEngineFactory.createEngineDescription(StanfordPosTagger.class, StanfordPosTagger.PARAM_LANGUAGE, "en"),
