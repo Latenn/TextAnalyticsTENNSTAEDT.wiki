@@ -6,9 +6,7 @@ Die Wahrscheinlichkeitsliste wird zunächst eingelesen. Anschließend werden fü
 
 `	
 	  
- for (int i = 0; i < words.size(); i++){
-    	   for (int x = 0; x < probWords.size(); x++){
-    		   if (words.get(i).equals(probWords.get(x))){ 
+
     	   posValue *= posProb.get(x);			 
     	   negValue *= negProb.get(x);   
     	   neuValue *= neuProb.get(x);`
