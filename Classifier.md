@@ -28,3 +28,5 @@ if (posValue > negValue && posValue > neuValue){
     	   detectedValue.setValue("neutral");
 
        }else { detectedValue.setValue("neutral");}`
+
+Kann durch die Werte keine Entscheidung erfolgen, wird die Majority-Class "neutral" ausgewählt.
