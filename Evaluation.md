@@ -25,6 +25,7 @@ Ausführliche Outputs:
 
 ### Alternatives Verfahren
 
+      (bestes SemEval 2015 Ergebnis: (f1_pos+f1_neg)/2 = 0.6484)
   
       **Ohne Smoothing**                            **Mit Smoothing**
 
