@@ -7,8 +7,8 @@ Im Testdatensatz waren ca. 39% der Tweets positiv, 17% negativ und 43% neutral.
 
 ### Benennung der Datensätze
 
-Gesamtdatensatz: [/src/test/resources/test/Training_Test_Data.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/Training_Test_Data.txt)
+Gesamtdatensatz: [Training_Test_Data.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/Training_Test_Data.txt)
 
-Trainingsdatensatz: [/src/test/resources/test/TrainingdataFinal.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/TrainingdataFinal.txt)
+Trainingsdatensatz: [TrainingdataFinal.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/TrainingdataFinal.txt)
 
-Testdatensatz: [/src/test/resources/test/Testdata.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/Testdata.txt)
+Testdatensatz: [Testdata.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/Testdata.txt)
