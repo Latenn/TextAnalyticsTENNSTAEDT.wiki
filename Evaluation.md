@@ -13,7 +13,7 @@
 
 
 
-Bei Anwendung des Smoothings steigt die Accuracy um 7.6% an, das durchschnittliche F-Measure verändert sich nur geringfügig. Es fällt auf, dass in beiden Fällen die Werte für negative Tweets besonders schlecht sind. 
+Bei Anwendung des Smoothings steigt die Accuracy um 7.6% an, das durchschnittliche F-Measure verändert sich nur geringfügig. Es fällt auf, dass in beiden Fällen die Werte für negative Tweets besonders schlecht sind. Es ist anzumerken, dass in den Trainingsdaten lediglich 14% aller Tweets negativ waren. Gegebenenfalls würde der Klassifikator mit einem größeren Trainingsset besser abschneiden.
 
 ### Alternatives Verfahren
 
