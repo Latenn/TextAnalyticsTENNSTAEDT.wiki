@@ -1,7 +1,8 @@
 ## Evaluation
 
-### Klassisches Verfahren ohne Smoothing    
+### Klassisches Verfahren    
 	  
+      **Ohne Smoothing**                            **Mit Smoothing**
 
       Accuracy = 0.4962043                          Accuracy = 0.57280888	 
       Average F-Measure = 0.4182115                 Average F-Measure = 0.42678288
