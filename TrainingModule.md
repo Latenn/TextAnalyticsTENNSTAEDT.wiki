@@ -18,4 +18,4 @@ Für das Training wird die Pipeline lediglich mit dem BreakIteratorSegmenter, de
                 AnalysisEngineFactory.createEngineDescription(TrainingModule.class)
         );
     }
-}`
+ `
