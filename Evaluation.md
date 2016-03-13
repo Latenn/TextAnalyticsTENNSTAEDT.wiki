@@ -3,7 +3,7 @@
 Die verschiedenen Ansätze liefern folgende Ergebniswerte:  
 
 
-    `	
+    
 	  
 
       posValue *= posProb.get(x);			 
