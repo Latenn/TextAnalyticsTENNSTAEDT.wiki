@@ -2,7 +2,8 @@
 
 Die verschiedenen Ansätze liefern folgende Ergebniswerte:
 
-`Accuracy: 0.4962043
+`Accuracy: 0.4962043  
+test
 Average F-Measure: 0.4182115
 Positive F-Measure: 0.43528563
 Negative F-Measure: 0.22479929
