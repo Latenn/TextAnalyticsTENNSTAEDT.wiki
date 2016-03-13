@@ -1,3 +1,3 @@
 ### Classifier
 
-Der Classifier bekommt als Argument eine Textdatei überliefert, die die der Klassifizierungslogik zugrunde liegende Wahrscheinlichkeitsliste darstellt. Diese wurde zuvor durch einen Probabiliy-Calculator-Durchlauf basierend auf der aus dem Trainingsdurchlauf resultierenden AdjectivesVerbsList berechnet.
+Der Classifier bekommt als Argument eine Textdatei überliefert, die die der Klassifizierungslogik zugrunde liegende Wahrscheinlichkeitsliste darstellt. Diese wurde zuvor durch einen Probabiliy-Calculator-Durchlauf basierend auf der aus dem [[Trainingsdurchlauf|TrainingModule]] resultierenden [AdjectivesVerbsList](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/AdjectivesVerbsList.txt) berechnet.
