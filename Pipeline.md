@@ -18,5 +18,24 @@ Die [Outputs](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.u
 
 ### Trainingsdurchlauf
 
-Im Trainingsdurchlauf bekommt der Reader als Trainingsdatensatz [TrainingdataFinal.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/TrainingdataFinal.txt) übergeben.
+Im Trainingsdurchlauf bekommt der Reader als Trainingsdatensatz [TrainingdataFinal.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/TrainingdataFinal.txt) übergeben.  
+In der Pipeline befinden sich im Trainingsdurchlauf lediglich BreakIteratorSegmenter, StanfordPosTagger und [[TrainingModule|TrainingModule]]:
+
+`
+
+
+    public static void main(String[] args)
+        throws Exception
+    {
+        SimplePipeline.runPipeline(
+                CollectionReaderFactory.createReader(
+                        MyReader.class,
+                        MyReader.PARAM_INPUT_FILE, "src/test/resources/test/TrainingdataFinal.txt"
+                ),
+                AnalysisEngineFactory.createEngineDescription(BreakIteratorSegmenter.class),
+                AnalysisEngineFactory.createEngineDescription(StanfordPosTagger.class, StanfordPosTagger.PARAM_LANGUAGE, "en"),
+                AnalysisEngineFactory.createEngineDescription(TrainingModule.class)
+        );
+    }
+ `
 
