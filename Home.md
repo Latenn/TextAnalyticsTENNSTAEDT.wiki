@@ -12,6 +12,8 @@ Das vorliegende Projekt behandelt die SemEval-Task "Sentiment Analysis in Twitte
 
 [[Lösungsansatz|Lösungsansatz]]
 
+[[Verwendung der Pipeline|Pipeline]]
+
 ## Funktionalitäten
 
 ### Pipeline-Module
