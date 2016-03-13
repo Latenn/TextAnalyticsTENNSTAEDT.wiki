@@ -4,8 +4,7 @@ Der Classifier bekommt als Argument eine Textdatei überliefert, die die der Kla
 
 Die Wahrscheinlichkeitsliste wird zunächst eingelesen. Anschließend werden für alle vorkommenden Wörter die Wahrscheinlichkeiten aus der Liste gelesen und je Klasse in einem Wert (positiv, negativ, neutral) zusammenmultipliziert:
 
-`
-for (int i = 0; i < words.size(); i++){
+`    for (int i = 0; i < words.size(); i++){
     	   for (int x = 0; x < probWords.size(); x++){
     		   if (words.get(i).equals(probWords.get(x))){ 
     			   
@@ -14,4 +13,4 @@ for (int i = 0; i < words.size(); i++){
     			   neuValue *= neuProb.get(x);	   
     		   }
     	   }
-       }`
+       }    `
