@@ -37,7 +37,7 @@ Die [Outputs](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.u
 
 Im Trainingsdurchlauf bekommt der Reader als Trainingsdatensatz [TrainingdataFinal.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/TrainingdataFinal.txt) übergeben.  
 In der Pipeline befinden sich im Trainingsdurchlauf lediglich BreakIteratorSegmenter, StanfordPosTagger und [[TrainingModule|TrainingModule]]:
-`
+
 
 
     public static void main(String[] args)
@@ -53,5 +53,5 @@ In der Pipeline befinden sich im Trainingsdurchlauf lediglich BreakIteratorSegme
                 AnalysisEngineFactory.createEngineDescription(TrainingModule.class)
         );
     }
- `
+ 
 
