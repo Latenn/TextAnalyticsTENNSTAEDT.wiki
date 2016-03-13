@@ -3,7 +3,7 @@
 ### Klassisches Verfahren ohne Smoothing    
 	  
 
-      Accuracy = 0.4962043	                    Accuracy = 0.57280888	 
+      Accuracy = 0.4962043                          Accuracy = 0.57280888	 
       Average F-Measure = 0.4182115                 Average F-Measure = 0.42678288
       -------------------------------               -------------------------------
       Positive F-Measure = 0.43528563               Positive F-Measure = 0.56677073
