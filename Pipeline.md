@@ -3,6 +3,23 @@
 ### Testdurchlauf
 
 Die Pipeline beinhaltet im Testdurchlauf 4 Module: BreakIteratorSegmenter, StanfordPosTagger, [[Classifier|Classifier]] und [[Printer|Printer]]. Als Testdatensatz dient hierbei [Testdata.txt](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/Testdata.txt).  
+`
+
+
+    public static void main(String[] args)
+        throws Exception
+    {
+        SimplePipeline.runPipeline(
+                CollectionReaderFactory.createReader(
+                        MyReader.class,
+                        MyReader.PARAM_INPUT_FILE, "src/test/resources/test/Testdata.txt"
+                ),
+                AnalysisEngineFactory.createEngineDescription(BreakIteratorSegmenter.class),
+                AnalysisEngineFactory.createEngineDescription(StanfordPosTagger.class, StanfordPosTagger.PARAM_LANGUAGE, "en"),
+                AnalysisEngineFactory.createEngineDescription(TrainingModule.class)
+        );
+    }
+ `
 Der Classifier bekommt als Argument eine der nach dem [[Trainingsdurchlauf|TrainingModule]] in den [Utility-Klassen](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/tree/master/de.unidue.langtech.teaching.pp.example/utility) berechneten Wahrscheinlichkeitslisten übergeben. Dabei sind die Listen wie folgt benannt:
 
 [UniqueProbabilityList](https://github.com/Latenn/TextAnalyticsTENNSTAEDT/blob/master/de.unidue.langtech.teaching.pp.example/src/test/resources/test/UniqueProbabilityList.txt) = Liste für die klassische Klassifizierung ohne Smoothing
